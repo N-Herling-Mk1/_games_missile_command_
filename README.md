@@ -51,6 +51,8 @@ A 90 s gameplay video (30 s per level) is attached to this repo's **Releases**, 
 
 ```
 README.md               this page
+index.html              splash front-end page (GitHub Pages)
+.nojekyll               serve the site as-is (no Jekyll build)
 docs/
   GAMES_2D.md           the existing 2D line: features, mods, version map
   THEATERS_3LEVEL.md    the 3-level design: levels, mechanics, physics, prototype findings
@@ -73,3 +75,14 @@ favicon/                tab icon set for the hub front-end page
 - **open**: still undecided
 
 Status of the 2D features comes from design notes and **still needs to be checked against the code** when the 2D repo is filled in.
+
+---
+
+## Front-end page
+
+`index.html` is the hub's splash page. It has a live interceptable sky, the boot sequence, game cards, the THEATERS levels and doc tiles.
+
+- **Turn it on:** repo Settings → Pages → *Deploy from a branch* → `main` / `(root)`.
+- Links to docs, Releases and the repo are worked out from the Pages URL, so the repo name doesn't need hard-coding. Opened locally, doc tiles fall back to the relative `docs/*.md` files.
+- The one hard-coded value is `og:image` in `<head>`, which must be absolute. Replace `REPO_NAME` there (see [`docs/BRAND.md`](docs/BRAND.md)).
+
